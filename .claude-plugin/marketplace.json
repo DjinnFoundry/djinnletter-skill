@@ -1,0 +1,11 @@
+{
+  "name": "djinnfoundry",
+  "owner": { "name": "DjinnFoundry", "email": "founders@djinnfoundry.com" },
+  "plugins": [
+    {
+      "name": "djinnletter",
+      "source": "./",
+      "description": "Run a newsletter from your agent on Djinnletter: skill plus remote MCP server."
+    }
+  ]
+}

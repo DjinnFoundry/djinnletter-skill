@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "djinnletter": {
+      "type": "http",
+      "url": "https://mcp.djinnletter.com/mcp"
+    }
+  }
+}
