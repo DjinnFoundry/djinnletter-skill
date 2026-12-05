@@ -1,6 +1,10 @@
 {
   "name": "djinnfoundry",
-  "owner": { "name": "DjinnFoundry", "email": "founders@djinnfoundry.com" },
+  "description": "DjinnFoundry plugins for Claude Code.",
+  "owner": {
+    "name": "DjinnFoundry",
+    "email": "founders@djinnfoundry.com"
+  },
   "plugins": [
     {
       "name": "djinnletter",
