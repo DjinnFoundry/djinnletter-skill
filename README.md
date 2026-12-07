@@ -1,6 +1,6 @@
 # Djinnletter skill and plugin
 
-[Djinnletter](https://djinnletter.com) delivers newsletters that your AI agent writes. The agent brings the words; Djinnletter keeps the audience, the sender domain, the draft, the approval, the delivery and the numbers. €2 per 1,000 emails, prepaid. The first 1,000 are free once you verify a sender domain and confirm your email, once per person.
+[Djinnletter](https://djinnletter.com) delivers newsletters that your AI agent writes. The agent brings the words; Djinnletter keeps the audience, the sender domain, the draft, the approval, the delivery and the numbers. Prepaid by the email, with no monthly fee; the price is on [djinnletter.com](https://djinnletter.com). The first 1,000 are free once you verify a sender domain and confirm your email, once per person.
 
 This repository holds what an agent needs to use it:
 
